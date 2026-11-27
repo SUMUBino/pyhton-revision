@@ -51,6 +51,26 @@ for i in range(len(notes)) :
       refuses.append(eleves[i])
 print ("les eleves admis sont : ", admis)
 print ("les eleves refuses sont : ", refuses)
+print(" another way with zip() function ####################")
+
+#another way to resolve the algorithm is :
+for eleve, note in zip(eleves, notes):
+    if note >= 16:
+        print(f"{eleve} a {note} : Excellent")
+        admis.append(eleve)
+    elif note >= 12:
+        print(f"{eleve} a {note} : Bien")
+        admis.append(eleve)
+    elif note >= 10:
+      print(f"{eleve} a {note} : Bien")
+      admis.append(eleve)
+    else:
+      print(f"{eleve} a {note} : insuffisant")
+      refuses.append(eleve)
+print ("les eleves admis sont : ", admis)
+print ("les eleves refuses sont : ", refuses)
+
+
 print(' EXercices 3 ----------------------------')
 
 """
